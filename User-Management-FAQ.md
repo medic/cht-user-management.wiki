@@ -1,5 +1,9 @@
 # User Management Tool
-## How to Resolve an eCHIS-KE Logic Error
+## Data in eCHIS is now showing in the User Management Tool
+Please click "Refresh".  This pulls the latest info in eCHIS into the User Management Tool.
+![image](https://github.com/medic/cht-user-management/assets/9014751/6902f9e6-d2ab-49a2-8cdb-c905ab7ba0ac)
+
+## Resolving an eCHIS-KE Logic Error
 This error happens when vital information is missing on the Community Health Unit. You'll need to add the information onto the CHU to resolve this. 
 https://www.loom.com/share/80e130733d094e4a829bdfe063d8b1e6
 
