@@ -16,6 +16,12 @@ This error happens when vital information is missing on the Community Health Uni
 https://www.loom.com/share/80e130733d094e4a829bdfe063d8b1e6
 
 # eCHIS User Management
+## Deleting an empty place
+This is useful for removing duplicates but only works when the place you want to delete has no data in it. So you can't delete a CHU with CHP areas like this; or a CHP area with households.  The "trick" is that you need to delete the "contact" within the area, and then you can delete the empty area.
+
+https://github.com/medic/cht-user-management/assets/9014751/4c22af31-5307-41d4-bdfc-bbfdbfda1951
+
+
 ## How can a CHA correct a CHP name or phone number
 You should use these steps only to correct spelling mistakes or edit phone numbers. If you want to change the CHP who is managing the area, you should [Replace an Existing Community Health Promoter](https://www.loom.com/share/0dc7881611664d7b8cbd6c810f95035b) so fresh credentials are issued and the old credentials are deactivated.
 
