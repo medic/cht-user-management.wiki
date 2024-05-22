@@ -1,4 +1,12 @@
 # User Management Tool
+## Moving a CHP or CHU
+Follow these steps to [Moving an Existing Place with the User Management Tool](https://www.loom.com/share/cd9e98aefedb490fae61775c86b9b6fe). This will get you to this screen with blue rectangle:
+![image](https://github.com/medic/cht-user-management/assets/9014751/88df3099-c611-44c0-a679-d69bf646ca53)
+
+Soon you will be able to move contacts with one click, but currently this is not yet ready.  The solution that we have today is "partially automated". What you are seeing in blue is a technical command which needs to be given to the eCHIS Technical Team. Please copy the command and paste it into this document? https://docs.google.com/spreadsheets/d/1g018_S8_1ZYOFwq6bTAH15dh-ueC4eNnGRkMr8wTV68/edit#gid=0. 
+
+Our team will execute the commands every few days and report status in the document
+
 ## Data in eCHIS is now showing in the User Management Tool
 Please click "Refresh".  This pulls the latest info in eCHIS into the User Management Tool.
 ![image](https://github.com/medic/cht-user-management/assets/9014751/6902f9e6-d2ab-49a2-8cdb-c905ab7ba0ac)
