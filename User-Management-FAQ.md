@@ -6,7 +6,7 @@ Soon you will be able to move contacts with one click, but currently this is not
 
 Our team will execute the commands every few days and report status in the document
 
-## Data in eCHIS is now showing in the User Management Tool
+## Data in eCHIS is not showing in the User Management Tool
 Please click "Refresh".  This pulls the latest info in eCHIS into the User Management Tool.
 ![image](https://github.com/medic/cht-user-management/assets/9014751/6902f9e6-d2ab-49a2-8cdb-c905ab7ba0ac)
 
