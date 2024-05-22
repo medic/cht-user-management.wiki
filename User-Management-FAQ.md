@@ -1,4 +1,3 @@
-# User Management Tool
 ## Moving a CHP or CHU
 Follow these steps to [Moving an Existing Place with the User Management Tool](https://www.loom.com/share/cd9e98aefedb490fae61775c86b9b6fe). This will get you to this screen with blue rectangle:
 ![image](https://github.com/medic/cht-user-management/assets/9014751/88df3099-c611-44c0-a679-d69bf646ca53)
@@ -15,8 +14,7 @@ Please click "Refresh".  This pulls the latest info in eCHIS into the User Manag
 This error happens when vital information is missing on the Community Health Unit. You'll need to add the information onto the CHU to resolve this. 
 https://www.loom.com/share/80e130733d094e4a829bdfe063d8b1e6
 
-# eCHIS User Management
-## Deleting an empty place
+## Deleting an empty CHU or CHP Area
 This is useful for removing duplicates but only works when the place you want to delete has no data in it. So you can't delete a CHU with CHP areas like this; or a CHP area with households.  The "trick" is that you need to delete the "contact" within the area, and then you can delete the empty area.
 
 https://github.com/medic/cht-user-management/assets/9014751/4c22af31-5307-41d4-bdfc-bbfdbfda1951
