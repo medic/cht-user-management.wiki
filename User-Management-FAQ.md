@@ -8,7 +8,7 @@ Our team will execute the commands every few days and report status in the docum
 
 ## Renaming a CHU
 Select the CHU and then click "Edit"
-[Screencast_20240529_121236.webm](https://github.com/medic/cht-user-management/assets/9014751/52c1c863-5159-45ed-bbcc-9736294225ce)
+![image](https://github.com/medic/cht-user-management/assets/9014751/c39d9ce5-33eb-4b2d-87ea-5d4ee8ecef17)
 
 ## Data in eCHIS is not showing in the User Management Tool
 Please click "Refresh".  This pulls the latest info in eCHIS into the User Management Tool.
