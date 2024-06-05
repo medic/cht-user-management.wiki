@@ -30,3 +30,5 @@ You should use these steps only to correct spelling mistakes or edit phone numbe
 
 [CHA changing CHP Name and Phone Number.webm](https://github.com/medic/cht-user-management/assets/9014751/b501172b-e49d-4ae3-b0c8-2303a5ae4e70)
 
+## How to Reset an Existing CHP's password
+Follow these steps to [Reset an Existing Password](https://www.loom.com/share/1fb1e126d0254210aea3da5a210e81d9?sid=7e21bc9c-a763-4bff-8e01-6f73631442c6).
