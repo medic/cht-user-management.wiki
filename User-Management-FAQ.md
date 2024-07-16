@@ -32,3 +32,18 @@ You should use these steps only to correct spelling mistakes or edit phone numbe
 
 ## How to Reset an Existing CHP's password
 Follow these steps to [Reset an Existing Password](https://www.loom.com/share/1fb1e126d0254210aea3da5a210e81d9?sid=7e21bc9c-a763-4bff-8e01-6f73631442c6).
+
+## Error fetching tasks or Error fetching targets 
+`Error fetching tasks` or `Error fetching targets` can look like either of these:
+![image](https://github.com/user-attachments/assets/d69b2f53-9a96-46f0-8442-80378018521d)
+![image](https://github.com/user-attachments/assets/003d1070-0d88-4507-a1ee-812d348c2e90)
+
+This error can happen for a variety of reasons, but the most frequently cause is that the user's account was not properly created. Typically, accounts in this state were created without the User Management Tool.
+
+Recommended steps to resolve the issue:
+
+1. Login to the User Management Tool for your instance
+1. Follow the steps to `Replace a CHP`, replacing the CHP with a new CHP with the exact same name and phone number
+1. Login using the CHP's new credentials
+
+If this does not resolve the issue, please escalate on the User Management Support WhatsApp channel.
