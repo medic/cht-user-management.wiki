@@ -46,4 +46,4 @@ Recommended steps to resolve the issue:
 1. Follow the steps to `Replace a CHP`, replacing the CHP with a new CHP with the exact same name and phone number
 1. Login using the CHP's new credentials
 
-If this does not resolve the issue, please escalate on the User Management Support WhatsApp channel.
+If this does not resolve the issue, please escalate on the User Management Support WhatsApp channel. Please share the instance and the username.
