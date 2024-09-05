@@ -47,3 +47,7 @@ Recommended steps to resolve the issue:
 1. Login using the CHP's new credentials
 
 If this does not resolve the issue, please escalate on the User Management Support WhatsApp channel. Please share the instance and the username.
+
+## Change User Language
+[Change User Language.webm](https://github.com/user-attachments/assets/eb7c3524-93d7-4f2b-9cf7-1506ab55ca04)
+
