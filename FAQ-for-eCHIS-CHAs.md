@@ -1,3 +1,15 @@
+## CHP's HH Visits and Referrals are 0 in Self-Assessment
+
+If you are seeing 0/0 for the CHP and do not agree with these numbers:
+
+1. Have the CHP complete self-assessment indicating that they disagree
+2. Complete a verification and approve or reject based on your evidence of the CHP's performance. It is best if CHPs share screenshots of performance tab from previous month.
+
+We are working to correct this issue with data quality. Your patience is appreciated.
+
+## CHA Seeing All 0s on Performance Tab
+This is a known problem in eCHIS. Tech team is working on it but experiencing delays. Thank you for your patience.
+
 ## Changing your name as the CHA
 If the CHA name or phone number is mispelt or inconsistent across CHUs, this can be corrected by the CHA. This will change:
 
