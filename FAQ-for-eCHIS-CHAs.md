@@ -1,3 +1,5 @@
+# Digital Payment
+
 ## CHA can't see a CHP's self-assessment even though the CHP completed it
 If a CHA cannot view and verify a CHP's self-assessment then the correct data is stuck somewhere and has not yet made it to the CHA's device.
 
@@ -7,8 +9,7 @@ If a CHA cannot view and verify a CHP's self-assessment then the correct data is
 1. After the CHP has completed step 3 above, ensure the CHA fully syncs all data.
 1. If the task still does not appear, go to the Contacts Tab and then back to the Tasks Tab. This ensures all tasks are loaded.
 
-## CHP's HH Visits and Referrals are 0 in Self-Assessment
-
+## CHP's HH Visits and Referrals are 0/0 in Self-Assessment
 If you are seeing 0/0 for the CHP and do not agree with these numbers:
 
 1. Have the CHP complete self-assessment indicating that they disagree
@@ -16,6 +17,19 @@ If you are seeing 0/0 for the CHP and do not agree with these numbers:
 
 We are working to correct this issue with data quality. Your patience is appreciated.
 
+## CHP Reporting They Cannot Find the Self-Assessment Task
+
+If a CHP indicates that the performance self-assessment task is not showing:
+
+1. Is today within the performance self-assessment window (Nairobi 1st to 3rd, Migori 1st to 7th)? If not, the task _should not appear_.
+1. Has the CHP scrolled down through the full task list? It can be a bit hard to find.
+1. Ask the CHP to check the date on their device. Ensure the date is accurate.
+
+It looks like this and is the only task with red text:
+
+![image](https://github.com/user-attachments/assets/9c06d9b8-2678-44da-ae61-73b4ce266b5e)
+
+# eCHIS User Management
 ## CHA Seeing All 0s on Performance Tab
 This is a known problem in eCHIS. Tech team is working on it but experiencing delays. Thank you for your patience.
 
@@ -31,18 +45,6 @@ If the CHA name or phone number is mispelt or inconsistent across CHUs, this can
 Follow these steps the steps in this video.
 
 https://github.com/user-attachments/assets/8e049d54-3ef1-40c8-9dc0-99ec8a179150
-
-## CHP Reporting They Cannot Find the Self-Assessment Task
-
-If a CHP indicates that the performance self-assessment task is not showing:
-
-1. Is today within the performance self-assessment window (Nairobi 1st to 3rd, Migori 1st to 7th)? If not, the task _should not appear_.
-1. Has the CHP scrolled down through the full task list? It can be a bit hard to find.
-1. Ask the CHP to check the date on their device. Ensure the date is accurate.
-
-It looks like this and is the only task with red text:
-
-![image](https://github.com/user-attachments/assets/9c06d9b8-2678-44da-ae61-73b4ce266b5e)
 
 ### CHP Seeing Red Screen with Error
 This user's account was improperly created or is now broken because of some deleted or removed data from eCHIS. 
