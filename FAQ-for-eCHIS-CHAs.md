@@ -1,4 +1,4 @@
-## CHA can't see a CHP's self-assessment even though it is complete
+## CHA can't see a CHP's self-assessment even though the CHP completed it
 If a CHA cannot view and verify a CHP's self-assessment then the correct data is stuck somewhere and has not yet made it to the CHA's device.
 
 1. Ensure CHA is logged into the account for the CHU which contains the CHP. Verify you can see the CHP's name on the contacts tab.
