@@ -1,3 +1,11 @@
+## CHA can't see a CHP's self-assessment even though it is complete
+If a CHA cannot view and verify a CHP's self-assessment then it has not yet made it to the CHA's device.
+
+1. Ensure CHA is logged into the account for the CHU which contains the CHP. You should be able to see their name on the contacts tab.
+1. Ensure the CHP has fully synced all data
+1. After the CHP syncs, ensure the CHA fully syncs all data
+1. Change from Tasks tab to the Contacts Tab and back to the Tasks Tab to ensure latest tasks are loaded
+
 ## CHP's HH Visits and Referrals are 0 in Self-Assessment
 
 If you are seeing 0/0 for the CHP and do not agree with these numbers:
