@@ -46,6 +46,6 @@ Follow these steps the steps in this video.
 
 https://github.com/user-attachments/assets/8e049d54-3ef1-40c8-9dc0-99ec8a179150
 
-### CHP Seeing Red Screen with Error
+## CHP Seeing Red Screen with Error
 This user's account was improperly created or is now broken because of some deleted or removed data from eCHIS. 
 Your subcounty coordinator can resolve this problem for you. Reach out to them sharing the description of the problem and the user's `username`.
