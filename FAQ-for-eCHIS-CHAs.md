@@ -15,3 +15,7 @@ If a CHP indicates that the performance self-assessment task is not showing:
 1. Is today within the performance self-assessment window (Nairobi 1st to 3rd, Migori 1st to 7th)? If not, the task _should not appear_.
 1. Has the CHP scrolled down through the full task list? It can be a bit hard to find.
 1. Ask the CHP to check the date on their device. Ensure the date is accurate.
+
+It looks like this and is the only task with red text:
+
+![image](https://github.com/user-attachments/assets/9c06d9b8-2678-44da-ae61-73b4ce266b5e)
