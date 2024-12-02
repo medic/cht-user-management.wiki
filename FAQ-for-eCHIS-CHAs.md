@@ -19,6 +19,9 @@ We are working to correct this issue with data quality. Your patience is appreci
 ## CHA Seeing All 0s on Performance Tab
 This is a known problem in eCHIS. Tech team is working on it but experiencing delays. Thank you for your patience.
 
+## A CHP is missing, needs to be replaced, or is in the wrong CHU in eCHIS
+Please work with your *county subcoordinators* to have CHPs added, replaced, or moved between CHUs.
+
 ## Changing your name as the CHA
 If the CHA name or phone number is mispelt or inconsistent across CHUs, this can be corrected by the CHA. This will change:
 
