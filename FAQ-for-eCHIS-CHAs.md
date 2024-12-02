@@ -31,3 +31,7 @@ If a CHP indicates that the performance self-assessment task is not showing:
 It looks like this and is the only task with red text:
 
 ![image](https://github.com/user-attachments/assets/9c06d9b8-2678-44da-ae61-73b4ce266b5e)
+
+### CHP Seeing Red Screen with Error
+This user's account was improperly created or is now broken because of some deleted or removed data from eCHIS. 
+Your subcounty coordinator can resolve this problem for you. Reach out to them sharing the description of the problem and the user's `username`.
