@@ -30,6 +30,15 @@ It looks like this and is the only task with red text:
 
 ![image](https://github.com/user-attachments/assets/9c06d9b8-2678-44da-ae61-73b4ce266b5e)
 
+## How can a CHA know if they have verified a CHP?
+Sometimes you maybe are not sure if you verified a CHP. To confirm, you can:
+
+1. Login to the CHA account for CHU with the CHP
+1. Find the CHP's Area and select it
+1. Scroll down to the reports section and look for a verification
+
+![image](https://github.com/user-attachments/assets/d3a00857-4552-44f2-bfed-5de24484de11)
+
 # eCHIS User Management
 ## CHA Seeing All 0s on Performance Tab
 This is a known problem in eCHIS. Tech team is working on it but experiencing delays. Thank you for your patience.
