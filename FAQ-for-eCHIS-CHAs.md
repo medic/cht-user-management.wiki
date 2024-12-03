@@ -1,8 +1,9 @@
 # Digital Payment
 
 ## CHA can't see a CHP's self-assessment even though the CHP completed it
-If a CHA cannot view and verify a CHP's self-assessment then the correct data is stuck somewhere and has not yet made it to the CHA's device.
+If a CHA cannot view and verify a CHP's self-assessment then the self-assessment data has not made it to the CHA's device.
 
+1. Ensure you have not already verified. If you click on the CHP's Area and scroll down to the reports section there should be no verification report listed.
 1. Get a screenshot from the CHP confirming they have completed the self-assessment. This will appear in reports tab.
 1. Ensure CHA is logged into the account for the CHU which contains the CHP. Verify you can see the CHP's name on the contacts tab.
 1. Ensure the CHP has fully synced their data after completing the self-assessment.
