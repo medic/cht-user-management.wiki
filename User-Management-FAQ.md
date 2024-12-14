@@ -51,3 +51,15 @@ If this does not resolve the issue, please escalate on the User Management Suppo
 ## Change User Language
 [Change User Language.webm](https://github.com/user-attachments/assets/eb7c3524-93d7-4f2b-9cf7-1506ab55ca04)
 
+## For a better app experience
+
+If a user sees this error
+
+![image](https://github.com/user-attachments/assets/e0b0ffd5-7a7b-4d54-9436-5674ad941efd)
+
+> For a better app experience, please contact your administrator or supervisor. Let them know to update cht-android.
+
+Upgrade the following through the Google Play Store:
+
+1. [eCHIS Kenya](https://github.com/medic/cht-android/) 
+1. [Android System Webview](https://play.google.com/store/apps/details?id=com.google.android.webview)
