@@ -59,7 +59,7 @@ If a user sees this error
 
 > For a better app experience, please contact your administrator or supervisor. Let them know to update cht-android.
 
-Upgrade the following through the Google Play Store:
+Confirm the following:
 
 1. Confirm you are not using the eCHIS training app. This error is visible to all users on the training app.
 1. Upgrade to the latest [Android System Webview](https://play.google.com/store/apps/details?id=com.google.android.webview)
