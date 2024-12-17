@@ -62,5 +62,5 @@ If a user sees this error
 Upgrade the following through the Google Play Store:
 
 1. Confirm you are not using the eCHIS training app. This error is visible to all users on the training app.
-1. [eCHIS Kenya](https://github.com/medic/cht-android/) 
-1. [Android System Webview](https://play.google.com/store/apps/details?id=com.google.android.webview)
+1. Upgrade to the latest [Android System Webview](https://play.google.com/store/apps/details?id=com.google.android.webview)
+1. Upgrade to the latest [eCHIS Kenya App](https://play.google.com/store/apps/details?id=org.medicmobile.webapp.mobile.moh_kenya_echis)
