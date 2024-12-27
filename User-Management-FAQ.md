@@ -1,20 +1,3 @@
-## Moving a CHP or CHU
-Follow these steps to [Moving an Existing Place with the User Management Tool](https://www.loom.com/share/cd9e98aefedb490fae61775c86b9b6fe). This will get you to this screen with blue rectangle:
-![image](https://github.com/medic/cht-user-management/assets/9014751/88df3099-c611-44c0-a679-d69bf646ca53)
-
-Soon you will be able to move contacts with one click, but currently this is not yet ready.  The solution that we have today is "partially automated". What you are seeing in blue is a technical command which needs to be given to the eCHIS Technical Team. Please copy the command and paste it into this document? https://docs.google.com/spreadsheets/d/1g018_S8_1ZYOFwq6bTAH15dh-ueC4eNnGRkMr8wTV68/edit#gid=0. 
-
-Our team will execute the commands every few days and report status in the document
-
-## Renaming a CHU
-Select the CHU and then click "Edit"
-
-https://github.com/medic/cht-user-management/assets/9014751/c26e7d71-0324-47b7-bb45-c470d6c773a2
-
-## Data in eCHIS is not showing in the User Management Tool
-Please click "Refresh".  This pulls the latest info in eCHIS into the User Management Tool.
-![image](https://github.com/medic/cht-user-management/assets/9014751/6902f9e6-d2ab-49a2-8cdb-c905ab7ba0ac)
-
 ## Resolving an eCHIS-KE Logic Error
 This error happens when vital information is missing on the Community Health Unit. You'll need to add the information onto the CHU to resolve this. 
 https://www.loom.com/share/80e130733d094e4a829bdfe063d8b1e6
@@ -23,12 +6,6 @@ https://www.loom.com/share/80e130733d094e4a829bdfe063d8b1e6
 This is useful for removing duplicates but only works when the place you want to delete has no data in it. So you can't delete a CHU with CHP areas like this; or a CHP area with households.  The "trick" is that you need to delete the "contact" within the area, and then you can delete the empty area.
 
 https://github.com/medic/cht-user-management/assets/9014751/4c22af31-5307-41d4-bdfc-bbfdbfda1951
-
-
-## How can a CHA correct a CHP name or phone number
-You should use these steps only to correct spelling mistakes or edit phone numbers. If you want to change the CHP who is managing the area, you should [Replace an Existing Community Health Promoter](https://www.loom.com/share/0dc7881611664d7b8cbd6c810f95035b) so fresh credentials are issued and the old credentials are deactivated.
-
-[CHA changing CHP Name and Phone Number.webm](https://github.com/medic/cht-user-management/assets/9014751/b501172b-e49d-4ae3-b0c8-2303a5ae4e70)
 
 ## How to Reset an Existing CHP's password
 Follow these steps to [Reset an Existing Password](https://www.loom.com/share/1fb1e126d0254210aea3da5a210e81d9?sid=7e21bc9c-a763-4bff-8e01-6f73631442c6).
@@ -64,3 +41,32 @@ Confirm the following:
 1. Confirm you are not using the eCHIS training app. This error is visible to all users on the training app.
 1. Upgrade to the latest [Android System Webview](https://play.google.com/store/apps/details?id=com.google.android.webview)
 1. Upgrade to the latest [eCHIS Kenya App](https://play.google.com/store/apps/details?id=org.medicmobile.webapp.mobile.moh_kenya_echis)
+
+# Managing the Contact Hierarchy 
+## Moving a CHP or CHU
+Follow these steps to [Moving an Existing Place with the User Management Tool](https://www.loom.com/share/cd9e98aefedb490fae61775c86b9b6fe). This will get you to this screen with blue rectangle:
+![image](https://github.com/medic/cht-user-management/assets/9014751/88df3099-c611-44c0-a679-d69bf646ca53)
+
+Soon you will be able to move contacts with one click, but currently this is not yet ready.  The solution that we have today is "partially automated". What you are seeing in blue is a technical command which needs to be given to the eCHIS Technical Team. Please copy the command and paste it into this document? https://docs.google.com/spreadsheets/d/1g018_S8_1ZYOFwq6bTAH15dh-ueC4eNnGRkMr8wTV68/edit#gid=0. 
+
+Our team will execute the commands every few days and report status in the document
+
+## Renaming a CHU
+Select the CHU and then click "Edit"
+
+https://github.com/medic/cht-user-management/assets/9014751/c26e7d71-0324-47b7-bb45-c470d6c773a2
+
+## Data in eCHIS is not showing in the User Management Tool
+Please click "Refresh".  This pulls the latest info in eCHIS into the User Management Tool.
+![image](https://github.com/medic/cht-user-management/assets/9014751/6902f9e6-d2ab-49a2-8cdb-c905ab7ba0ac)
+
+## How can a CHA correct a CHP name or phone number
+You should use these steps only to correct spelling mistakes or edit phone numbers. If you want to change the CHP who is managing the area, you should [Replace an Existing Community Health Promoter](https://www.loom.com/share/0dc7881611664d7b8cbd6c810f95035b) so fresh credentials are issued and the old credentials are deactivated.
+
+[CHA changing CHP Name and Phone Number.webm](https://github.com/medic/cht-user-management/assets/9014751/b501172b-e49d-4ae3-b0c8-2303a5ae4e70)
+
+## Merging Duplicate CHPs or CHUs
+https://www.loom.com/share/ff30ef54144845f2bdef082eb5fcec26?sid=eadc04f2-5852-4d47-90c2-fce004ecf5cb
+
+## Deleting a CHP Area
+https://www.loom.com/share/2796f2fbf3d4410ca5c99b39723dd882?sid=7b77635a-3f1d-4c54-b4a9-38128dfd2933
