@@ -13,3 +13,11 @@
 
 1. [Applying filters to find my county/sub-county](https://drive.google.com/file/d/1J11HE7tgCdbHQFnMn2iWPcyq0IkkMrI8/view?usp=drive_link)
 1. [Understanding Required Actions from CHPs and CHAs](https://drive.google.com/file/d/1Ua2zK_I2lyiBIueTQvfwXM6DyQzYT4tM/view?usp=drive_link)
+
+## How to reset verification for a CHP?
+
+1. Go to `Contacts` tab in eCHIS
+1. Select the Sub-County, the CHU, and then the CHP Area
+1. Scroll down to `Reports` and click on the latest `Performance Verification` report
+1. In the top right, select the three dots `...` and click `Delete`
+1. Tell the CHP to sync and redo verification
