@@ -70,3 +70,8 @@ https://www.loom.com/share/ff30ef54144845f2bdef082eb5fcec26?sid=eadc04f2-5852-4d
 
 ## Deleting a CHP Area
 https://www.loom.com/share/2796f2fbf3d4410ca5c99b39723dd882?sid=7b77635a-3f1d-4c54-b4a9-38128dfd2933
+
+## CHT: Adding a place to a user account
+User managers can be assigned new places in the CHT if they need to see suggestions from these new places in the UMT forms
+
+![Screenshot 2025-01-21 at 16-35-15 App Management](https://github.com/user-attachments/assets/0eae166a-f815-4a37-8f58-addd0542abd9)
