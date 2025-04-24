@@ -59,7 +59,8 @@ and clicking on their primary contact, in this case `Test Cha`
 
 5. Next, copy their URL from the browser
 
-![cha_url](https://github.com/user-attachments/assets/d26c3111-ae69-426e-acc0-b1de95f85297)
+![cha_url_2](https://github.com/user-attachments/assets/81abe4e1-4d91-49bc-bf7f-55d151160ea0)
+
 
 and paste it in the user management tool
 
