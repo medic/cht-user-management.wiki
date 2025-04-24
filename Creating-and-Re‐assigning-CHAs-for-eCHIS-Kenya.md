@@ -1,6 +1,6 @@
 ## Creating CHAs
 
-The CHT now supports having single user accounts managing multiple places. In this guide, we'll show you how to create a CHA who will manage multiple CHUs on a single account
+The CHT now supports having single user accounts supervising multiple places. In this guide, we'll show you how to create a CHA who will manage multiple CHUs on a single account
 
 1. First we will click on `+ Add` which is on the top navigation bar and select `Create New` under `Community Health Unit`. You should see the form below. Next fill out the CHA's details
 
