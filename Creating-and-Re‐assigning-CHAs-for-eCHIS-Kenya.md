@@ -26,7 +26,7 @@ The CHT now supports having single user accounts managing multiple places. In th
 
 ![homepage again](https://github.com/user-attachments/assets/f11b7d22-c3c6-4627-9c1d-fe63db0abac1)
 
-7. If you check the instance, you'll find that the CHUs are created and all share the same CHA. You can also confirm this after you download the credentials file where the CHA's username and password will be the same for all three CHUs
+7. If you check the instance, you'll find that the CHUs are created and all share the same Primary Contact. You can also confirm this after you download the credentials file where you'll find that the CHA's username and password are the same for all three CHUs
 
 ![instance](https://github.com/user-attachments/assets/0d9841a9-c6cf-4cb5-bf2d-7b11944b4c85)
 
