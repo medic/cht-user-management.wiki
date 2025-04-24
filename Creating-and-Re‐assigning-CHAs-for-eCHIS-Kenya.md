@@ -35,4 +35,36 @@ The CHT now supports having single user accounts managing multiple places. In th
 
 Scenario 1: You have a CHA with multiple user accounts for each CHU they supervise but you want the CHA to have one user account for all the CHUs they supervise
 
+Using the previous example, let's assume `CHU One`, `CHU Two` and `CHU Three` had already been created for a CHA and the CHA had 3 user accounts `CHA_1` `CHA_2` and `CHA_3` for each CHU. We now want to have one user account `CHA_1` for the three CHUs.
 
+1. First click on `Manage` in the top navigation bar and select "Re-assign Community Health Unit". Next we will fill in the form and select `CHU Two` which is in `Machakos`. 
+
+![fill_chu](https://github.com/user-attachments/assets/ccf271a3-c592-4c98-a751-6754f38051db)
+
+2. Next we'll click on the `Add` button which will add `CHU Two` to the list below the form meaning it's ready to be re-assigned
+
+![reassign_list](https://github.com/user-attachments/assets/add9edd5-2e52-44f8-9727-11c238e21599)
+
+3. Next we will repeat the process and add `CHU Three` as well
+
+![both_chus](https://github.com/user-attachments/assets/3cf24833-d4c6-428d-a165-e473fefc5929)
+
+4. From here, we need to go to the ECHIS instance to get a URL Link to the `CHA_1` account. We can do this by searching for the `CHU One` 
+
+![search_chu_one](https://github.com/user-attachments/assets/e8a24759-4bc9-487f-bdc8-c0c9b4bb2a0e)
+
+and clicking on their primary contact, in this case `Test Cha`
+
+![chu_one_contact](https://github.com/user-attachments/assets/d514f3ed-303b-44c9-b724-9aafb4248c64)
+
+5. Next, copy their URL from the browser
+
+![cha_url](https://github.com/user-attachments/assets/d26c3111-ae69-426e-acc0-b1de95f85297)
+
+and paste it in the user management tool
+
+![link](https://github.com/user-attachments/assets/0364e181-58e8-4c9c-b9ad-b38a18a99507)
+
+6. Lastly click on the Re-assign button and wait for a green `success` message to show next to the CHU names. If all is successful, `CHU One`, `CHU Two` and `CHU Three` are all supervised by `Test Cha` on one user account. Click on `Done` to go back to the homepage.
+
+![sucess](https://github.com/user-attachments/assets/6f785a07-966c-4b86-9fdd-69a9884582ff)
