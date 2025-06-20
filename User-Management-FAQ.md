@@ -57,8 +57,13 @@ Select the CHU and then click "Edit"
 https://github.com/medic/cht-user-management/assets/9014751/c26e7d71-0324-47b7-bb45-c470d6c773a2
 
 ## Data in eCHIS is not showing in the User Management Tool
-Please click "Refresh".  This pulls the latest info in eCHIS into the User Management Tool.
+Please click "Refresh". This pulls the latest info in eCHIS into the User Management Tool.
+
 ![image](https://github.com/medic/cht-user-management/assets/9014751/6902f9e6-d2ab-49a2-8cdb-c905ab7ba0ac)
+
+You can also refresh the data directly on the input form. This is helpful in cases where you've created places on eCHIS, eg. CHUs, and want them to be immediately available on the user management app without leaving the form to click `refresh` as shown above.
+
+![refresh](https://github.com/user-attachments/assets/f5724a62-f58e-4c2b-a74b-e9c81fdfa351)
 
 ## How can a CHA correct a CHP name or phone number
 You should use these steps only to correct spelling mistakes or edit phone numbers. If you want to change the CHP who is managing the area, you should [Replace an Existing Community Health Promoter](https://www.loom.com/share/0dc7881611664d7b8cbd6c810f95035b) so fresh credentials are issued and the old credentials are deactivated.
