@@ -65,6 +65,13 @@ You can also refresh the data directly on the input form. This is helpful in cas
 
 ![refresh](https://github.com/user-attachments/assets/f5724a62-f58e-4c2b-a74b-e9c81fdfa351)
 
+![Screenshot 2025-06-20 at 19-01-35 CHT User Management Tool](https://github.com/user-attachments/assets/f141880d-a235-42c5-8ec5-319389e45c20)
+
+![Screenshot 2025-06-20 at 19-02-08 CHT User Management Tool](https://github.com/user-attachments/assets/02007d98-41a1-4cac-a438-299af3b1c663)
+
+After the refresh is done, the search results will be updated with the place you created
+
+
 ## How can a CHA correct a CHP name or phone number
 You should use these steps only to correct spelling mistakes or edit phone numbers. If you want to change the CHP who is managing the area, you should [Replace an Existing Community Health Promoter](https://www.loom.com/share/0dc7881611664d7b8cbd6c810f95035b) so fresh credentials are issued and the old credentials are deactivated.
 
