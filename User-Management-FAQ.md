@@ -87,3 +87,45 @@ https://www.loom.com/share/2796f2fbf3d4410ca5c99b39723dd882?sid=7b77635a-3f1d-4c
 User managers can be assigned new places in the CHT if they need to see suggestions from these new places in the UMT forms
 
 ![Screenshot 2025-01-21 at 16-35-15 App Management](https://github.com/user-attachments/assets/0eae166a-f815-4a37-8f58-addd0542abd9)
+
+## Audit log
+
+The Audit log is stored on the contact documents themselves in CouchDB. For example, this is a stanza on the JSON from a contact created with the tool:
+
+```json
+  "user_attribution": {
+    "tool": "cht_usr-1.0.2",
+    "username": "medic",
+    "created_time": 1706062507968
+  }
+```
+
+For replacements, the previous primary contact is logged
+
+```json
+"user_attribution": {
+    "tool": "cht-user-management-2.1.18",
+    "username": "medic",
+    "created_time": 1750851793126,
+    "replacement": "New Chp Area",
+    "warnings": [],
+    "previousPrimaryContacts": [
+      "c8ff5f0cbaf6f6419139d154830088b3"
+    ]
+  }
+```
+
+Some unresolved warnings at the time of creation are logged
+
+```json
+"user_attribution": {
+    "tool": "cht-user-management-2.1.18",
+    "username": "medic",
+    "created_time": 1750851555359,
+    "warnings": [
+      "A place with the same \"CHU Code\" exists on the instance. ID \"[\"b541d403-6c11-4f80-a1a0-27f35670ca3b\"]\""
+    ]
+  }
+```
+
+To get a list you would need to download every single contact document and aggregate the data you're looking for. Alternately, you may be able to get this data with a [couch2pg instance](https://github.com/medic/cht-couch2pg/).
