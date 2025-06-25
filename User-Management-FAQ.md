@@ -90,7 +90,9 @@ User managers can be assigned new places in the CHT if they need to see suggesti
 
 # Audit log
 
-The Audit log is stored on the contact documents themselves in CouchDB. For example, this is a stanza on the JSON from a contact created with the tool:
+## Admin users
+
+An audit log exists which is used to keep track of who created a user and when. This is only accessible by admin users but can be exposed via other tools eg. [couch2pg](https://github.com/medic/cht-couch2pg/) for dashboards. The Audit log is stored on the contact documents themselves in CouchDB. For example, this is a stanza on the JSON from a contact created with the tool:
 
 ```json
   "user_attribution": {
