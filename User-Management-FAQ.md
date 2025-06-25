@@ -88,7 +88,7 @@ User managers can be assigned new places in the CHT if they need to see suggesti
 
 ![Screenshot 2025-01-21 at 16-35-15 App Management](https://github.com/user-attachments/assets/0eae166a-f815-4a37-8f58-addd0542abd9)
 
-## Audit log
+# Audit log
 
 The Audit log is stored on the contact documents themselves in CouchDB. For example, this is a stanza on the JSON from a contact created with the tool:
 
@@ -115,7 +115,7 @@ For replacements, the previous primary contact is logged
   }
 ```
 
-Some unresolved warnings at the time of creation are logged
+Some none-blocking unresolved warnings at the time of creation are logged
 
 ```json
 "user_attribution": {
