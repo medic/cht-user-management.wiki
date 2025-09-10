@@ -69,3 +69,5 @@ and paste it in the user management tool
 6. Lastly click on the Re-assign button and wait for a green `success` message to show next to the CHU names. If all is successful, `CHU One`, `CHU Two` and `CHU Three` are all supervised by `Test Cha` on one user account. Click on `Done` to go back to the homepage.
 
 ![sucess](https://github.com/user-attachments/assets/6f785a07-966c-4b86-9fdd-69a9884582ff)
+
+7. Remember: Log in to the eCHIS instance and confirm that the reassigned CHUS are appearing under the CHA account that the CHUs have been assigned under
