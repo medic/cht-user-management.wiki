@@ -41,13 +41,15 @@ Using the previous example, let's assume `CHU One`, `CHU Two` and `CHU Three` ha
 
 ![fill_chu](https://github.com/user-attachments/assets/ccf271a3-c592-4c98-a751-6754f38051db)
 
-2. Next we'll click on the `Add` button which will add `CHU Two` to the list below the form meaning it's ready to be re-assigned
+2. Next we'll click on the `Add` button which will add `CHU Two` to the list below the form, meaning it's ready to be re-assigned
 
 ![reassign_list](https://github.com/user-attachments/assets/add9edd5-2e52-44f8-9727-11c238e21599)
 
 3. Next we will repeat the process and add `CHU Three` as well
 
 ![both_chus](https://github.com/user-attachments/assets/3cf24833-d4c6-428d-a165-e473fefc5929)
+
+****NB**: The CHU whose account will be used to supervise the others should not be added to the list; otherwise, it will be disabled and will not appear in the final merged account User interface**
 
 4. From here, we need to go to the ECHIS instance to get a URL Link to the `CHA_1` account. We can do this by searching for the `CHU One` 
 
