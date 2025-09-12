@@ -51,20 +51,19 @@ Using the previous example, let's assume `CHU One`, `CHU Two` and `CHU Three` ha
 
 ****NB**: The CHU whose account will be used to supervise the others should not be added to the list; otherwise, it will be disabled and will not appear in the final merged account User interface**
 
-4. From here, we need to go to the ECHIS instance to get a URL Link to the `CHA_1` account. We can do this by searching for the `CHU One` 
+4. From here, we need to go to the ECHIS instance to get a URL Link to the `CHA_1` account. We can do this by searching for the `CHU One` and clicking on their primary contact, in this case `Test Cha` 
 
 ![search_chu_one](https://github.com/user-attachments/assets/e8a24759-4bc9-487f-bdc8-c0c9b4bb2a0e)
 
-and clicking on their primary contact, in this case `Test Cha`
+
 
 ![chu_one_contact](https://github.com/user-attachments/assets/d514f3ed-303b-44c9-b724-9aafb4248c64)
 
-5. Next, copy their URL from the browser
+5. Next, copy their URL from the browser and paste it in the user management tool
 
 ![cha_url_2](https://github.com/user-attachments/assets/81abe4e1-4d91-49bc-bf7f-55d151160ea0)
 
 
-and paste it in the user management tool
 
 ![link](https://github.com/user-attachments/assets/0364e181-58e8-4c9c-b9ad-b38a18a99507)
 
