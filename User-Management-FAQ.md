@@ -44,12 +44,16 @@ Confirm the following:
 
 # Managing the Contact Hierarchy 
 ## Moving a CHP or CHU
-Follow these steps to [Moving an Existing Place with the User Management Tool](https://www.loom.com/share/cd9e98aefedb490fae61775c86b9b6fe). This will get you to this screen with blue rectangle:
-![image](https://github.com/medic/cht-user-management/assets/9014751/88df3099-c611-44c0-a679-d69bf646ca53)
 
-Soon you will be able to move contacts with one click, but currently this is not yet ready.  The solution that we have today is "partially automated". What you are seeing in blue is a technical command which needs to be given to the eCHIS Technical Team. Please copy the command and paste it into this document? https://docs.google.com/spreadsheets/d/1g018_S8_1ZYOFwq6bTAH15dh-ueC4eNnGRkMr8wTV68/edit#gid=0. 
+1. Log in to the user management tool via https://users.echis.go.ke/
+2. Click on the Manage tab, then select Move CHP or CHU.
+3. Provide the required details as per the form layout and click the move button
+<img width="1434" height="902" alt="move CHP" src="https://github.com/user-attachments/assets/3bd92655-3899-4c5c-bc01-f14f3e24a5c1" />
+4. A summary of the CHP details to be moved is generated as shown below. This enables the user manager to verify them for correctness.
+<img width="1418" height="690" alt="summary" src="https://github.com/user-attachments/assets/1f110d92-826a-4af8-84db-fbb0dbb310ec" />
+5. Lastly, click the CONFIRM MOVE button. The CHP or CHU will be moved accordingly
 
-Our team will execute the commands every few days and report status in the document
+**NB:** _**Please ensure all affected users have synced their data fully before they are moved, or data may be lost**_.
 
 ## Renaming a CHU
 Select the CHU and then click "Edit"
